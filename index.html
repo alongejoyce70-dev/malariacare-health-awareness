@@ -1,0 +1,649 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MalariaCare is a community health awareness platform educating people about malaria prevention, symptoms, treatment and community activities.">
+    <title>MalariaCare | Community Health Awareness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">
+                <span class="logo-icon"><i class="fas fa-heartbeat"></i></span>
+                <span>Malaria<span class="logo-green">Care</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#information">Health Information</a></li>
+                <li><a href="#prevention">Prevention</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#faq">FAQs</a></li>
+                <li><a href="#contact" class="nav-contact">Contact Us</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="hero-tag">
+                    <i class="fas fa-shield-heart"></i> COMMUNITY HEALTH AWARENESS
+                </span>
+
+                <h1>Stop Malaria.<br><span>Protect Every Life.</span></h1>
+
+                <p>
+                    Together, we can build healthier communities through
+                    education, prevention and early treatment.
+                    Learn how to protect yourself and your family from malaria.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#prevention" class="btn btn-primary">
+                        Learn Prevention Tips <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#about" class="btn btn-outline">Discover Our Campaign</a>
+                </div>
+
+                <div class="hero-note">
+                    <i class="fas fa-check-circle"></i>
+                    Awareness today. A healthier tomorrow.
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK INFORMATION -->
+        <section class="quick-info">
+            <div class="container info-grid">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-mosquito"></i></div>
+                    <div>
+                        <h3>Know the Cause</h3>
+                        <p>Understand how malaria spreads.</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-shield-virus"></i></div>
+                    <div>
+                        <h3>Prevent Infection</h3>
+                        <p>Learn simple protection methods.</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-hospital"></i></div>
+                    <div>
+                        <h3>Seek Early Care</h3>
+                        <p>Get tested and treated promptly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=85"
+                         alt="Healthcare professional providing community health education">
+                    <div class="image-badge">
+                        <i class="fas fa-heart"></i>
+                        <div>
+                            <strong>Healthy Communities</strong>
+                            <span>Start With Awareness</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-label">ABOUT OUR CAMPAIGN</span>
+                    <h2>Creating a Future Free From Malaria</h2>
+
+                    <p>
+                        MalariaCare is a community health awareness initiative
+                        dedicated to educating individuals and families about
+                        malaria and its prevention.
+                    </p>
+
+                    <p>
+                        We believe that everyone deserves access to reliable
+                        health information. Through education, outreach
+                        programmes and community participation, we encourage
+                        healthy habits that help reduce malaria infections.
+                    </p>
+
+                    <div class="about-points">
+                        <div><i class="fas fa-check-circle"></i> Promote malaria awareness.</div>
+                        <div><i class="fas fa-check-circle"></i> Encourage mosquito bite prevention.</div>
+                        <div><i class="fas fa-check-circle"></i> Support early testing and treatment.</div>
+                        <div><i class="fas fa-check-circle"></i> Educate families and communities.</div>
+                    </div>
+
+                    <a href="#activities" class="btn btn-dark">Explore Our Activities</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HEALTH INFORMATION -->
+        <section class="section health-section" id="information">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">UNDERSTAND MALARIA</span>
+                    <h2>Important Health Information</h2>
+                    <p>Knowledge is the first step towards protecting yourself and others.</p>
+                </div>
+
+                <div class="health-grid">
+
+                    <article class="health-card">
+                        <div class="health-icon"><i class="fas fa-mosquito"></i></div>
+                        <h3>What Is Malaria?</h3>
+                        <p>
+                            Malaria is a serious disease caused by Plasmodium
+                            parasites. It is commonly transmitted to humans
+                            through the bite of an infected female Anopheles mosquito.
+                        </p>
+                    </article>
+
+                    <article class="health-card">
+                        <div class="health-icon"><i class="fas fa-virus"></i></div>
+                        <h3>How Does It Spread?</h3>
+                        <p>
+                            Malaria mainly spreads through bites from infected
+                            mosquitoes. It can also be transmitted through
+                            infected blood in certain medical circumstances.
+                        </p>
+                    </article>
+
+                    <article class="health-card">
+                        <div class="health-icon"><i class="fas fa-temperature-high"></i></div>
+                        <h3>Common Symptoms</h3>
+                        <p>
+                            Common early symptoms include fever, headache,
+                            chills and general body weakness. Symptoms require
+                            medical assessment and testing.
+                        </p>
+                    </article>
+
+                </div>
+
+                <div class="warning-box">
+                    <div class="warning-icon"><i class="fas fa-triangle-exclamation"></i></div>
+                    <div>
+                        <h3>Important Health Warning</h3>
+                        <p>
+                            Malaria can become life-threatening if not treated
+                            promptly. Anyone with suspected malaria should seek
+                            testing and medical attention. Severe symptoms such
+                            as difficulty breathing, convulsions or impaired
+                            consciousness require emergency care.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PREVENTION -->
+        <section class="section prevention-section" id="prevention">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">PROTECT YOURSELF</span>
+                    <h2>Simple Ways to Prevent Malaria</h2>
+                    <p>Small everyday actions can make a big difference in protecting your family.</p>
+                </div>
+
+                <div class="prevention-grid">
+
+                    <div class="prevention-card">
+                        <div class="prevention-number">01</div>
+                        <div class="prevention-icon"><i class="fas fa-bed"></i></div>
+                        <h3>Sleep Under Treated Nets</h3>
+                        <p>Use an insecticide-treated mosquito net correctly every night.</p>
+                    </div>
+
+                    <div class="prevention-card">
+                        <div class="prevention-number">02</div>
+                        <div class="prevention-icon"><i class="fas fa-house-chimney"></i></div>
+                        <h3>Protect Your Home</h3>
+                        <p>Use window and door screens where possible to keep mosquitoes outside.</p>
+                    </div>
+
+                    <div class="prevention-card">
+                        <div class="prevention-number">03</div>
+                        <div class="prevention-icon"><i class="fas fa-broom"></i></div>
+                        <h3>Keep Your Environment Clean</h3>
+                        <p>Remove stagnant water and clear containers that can collect rainwater.</p>
+                    </div>
+
+                    <div class="prevention-card">
+                        <div class="prevention-number">04</div>
+                        <div class="prevention-icon"><i class="fas fa-shirt"></i></div>
+                        <h3>Wear Protective Clothing</h3>
+                        <p>Wear clothing that covers your arms and legs, especially after dusk.</p>
+                    </div>
+
+                    <div class="prevention-card">
+                        <div class="prevention-number">05</div>
+                        <div class="prevention-icon"><i class="fas fa-spray-can-sparkles"></i></div>
+                        <h3>Use Mosquito Repellent</h3>
+                        <p>Use an approved mosquito repellent according to its instructions.</p>
+                    </div>
+
+                    <div class="prevention-card">
+                        <div class="prevention-number">06</div>
+                        <div class="prevention-icon"><i class="fas fa-user-doctor"></i></div>
+                        <h3>Get Tested Early</h3>
+                        <p>Seek a malaria test when symptoms appear and follow professional advice.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- MYTH VS FACT -->
+        <section class="section myth-section" id="myths">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">TEST YOUR KNOWLEDGE</span>
+                    <h2>Malaria: Myth vs Fact</h2>
+                    <p>Some things people believe about malaria are not true. Click each card to discover the facts.</p>
+                </div>
+
+                <div class="myth-grid">
+
+                    <button class="flip-card" type="button" aria-pressed="false">
+                        <span class="flip-inner">
+                            <span class="flip-front">
+                                <span class="myth-label"><i class="fas fa-circle-question"></i> MYTH</span>
+                                <strong>Malaria is caused by eating too much sugar.</strong>
+                                <span class="flip-hint">Click to reveal the fact <i class="fas fa-rotate"></i></span>
+                            </span>
+                            <span class="flip-back">
+                                <span class="fact-label"><i class="fas fa-check-circle"></i> FACT</span>
+                                <strong>Malaria is caused by Plasmodium parasites transmitted mainly through infected female Anopheles mosquito bites.</strong>
+                                <span class="flip-hint">Click to return to myth</span>
+                            </span>
+                        </span>
+                    </button>
+
+                    <button class="flip-card" type="button" aria-pressed="false">
+                        <span class="flip-inner">
+                            <span class="flip-front">
+                                <span class="myth-label"><i class="fas fa-circle-question"></i> MYTH</span>
+                                <strong>Mosquito nets are not necessary if you sleep indoors.</strong>
+                                <span class="flip-hint">Click to reveal the fact <i class="fas fa-rotate"></i></span>
+                            </span>
+                            <span class="flip-back">
+                                <span class="fact-label"><i class="fas fa-check-circle"></i> FACT</span>
+                                <strong>Infected mosquitoes can enter homes. Sleeping under an insecticide-treated net helps protect you.</strong>
+                                <span class="flip-hint">Click to return to myth</span>
+                            </span>
+                        </span>
+                    </button>
+
+                    <button class="flip-card" type="button" aria-pressed="false">
+                        <span class="flip-inner">
+                            <span class="flip-front">
+                                <span class="myth-label"><i class="fas fa-circle-question"></i> MYTH</span>
+                                <strong>Every fever is automatically malaria.</strong>
+                                <span class="flip-hint">Click to reveal the fact <i class="fas fa-rotate"></i></span>
+                            </span>
+                            <span class="flip-back">
+                                <span class="fact-label"><i class="fas fa-check-circle"></i> FACT</span>
+                                <strong>Fever can have many causes. A malaria test helps confirm whether malaria parasites are present.</strong>
+                                <span class="flip-hint">Click to return to myth</span>
+                            </span>
+                        </span>
+                    </button>
+
+                    <button class="flip-card" type="button" aria-pressed="false">
+                        <span class="flip-inner">
+                            <span class="flip-front">
+                                <span class="myth-label"><i class="fas fa-circle-question"></i> MYTH</span>
+                                <strong>Malaria cannot be prevented.</strong>
+                                <span class="flip-hint">Click to reveal the fact <i class="fas fa-rotate"></i></span>
+                            </span>
+                            <span class="flip-back">
+                                <span class="fact-label"><i class="fas fa-check-circle"></i> FACT</span>
+                                <strong>Malaria risk can be reduced through treated nets, mosquito control, repellents and other preventive measures.</strong>
+                                <span class="flip-hint">Click to return to myth</span>
+                            </span>
+                        </span>
+                    </button>
+
+                    <button class="flip-card" type="button" aria-pressed="false">
+                        <span class="flip-inner">
+                            <span class="flip-front">
+                                <span class="myth-label"><i class="fas fa-circle-question"></i> MYTH</span>
+                                <strong>Children and pregnant women are not at special risk.</strong>
+                                <span class="flip-hint">Click to reveal the fact <i class="fas fa-rotate"></i></span>
+                            </span>
+                            <span class="flip-back">
+                                <span class="fact-label"><i class="fas fa-check-circle"></i> FACT</span>
+                                <strong>Young children and pregnant women are among the groups at higher risk of severe malaria.</strong>
+                                <span class="flip-hint">Click to return to myth</span>
+                            </span>
+                        </span>
+                    </button>
+
+                    <button class="flip-card" type="button" aria-pressed="false">
+                        <span class="flip-inner">
+                            <span class="flip-front">
+                                <span class="myth-label"><i class="fas fa-circle-question"></i> MYTH</span>
+                                <strong>You should treat malaria without getting tested.</strong>
+                                <span class="flip-hint">Click to reveal the fact <i class="fas fa-rotate"></i></span>
+                            </span>
+                            <span class="flip-back">
+                                <span class="fact-label"><i class="fas fa-check-circle"></i> FACT</span>
+                                <strong>Suspected malaria should be confirmed with a recommended diagnostic test, and treatment should follow professional advice.</strong>
+                                <span class="flip-hint">Click to return to myth</span>
+                            </span>
+                        </span>
+                    </button>
+
+                </div>
+
+                <p class="myth-footer">
+                    <i class="fas fa-lightbulb"></i>
+                    Share accurate health information. Help your community stay informed.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- ACTIVITIES -->
+        <section class="section activities-section" id="activities">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">COMMUNITY PARTICIPATION</span>
+                    <h2>Our Awareness Activities</h2>
+                    <p>Promoting healthier communities through education and collective action.</p>
+                </div>
+
+                <div class="activities-grid">
+
+                    <article class="activity-card">
+                        <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=800&q=85"
+                             alt="Community members participating in a health awareness meeting">
+                        <div class="activity-content">
+                            <span class="activity-tag">COMMUNITY OUTREACH</span>
+                            <h3>Community Health Education</h3>
+                            <p>Educational meetings that teach families about malaria transmission, symptoms and prevention.</p>
+                        </div>
+                    </article>
+
+                    <article class="activity-card">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=85"
+                             alt="Healthcare worker discussing health with a community member">
+                        <div class="activity-content">
+                            <span class="activity-tag">HEALTH EDUCATION</span>
+                            <h3>Health Awareness Campaigns</h3>
+                            <p>Sharing reliable health information through schools, community centres and public events.</p>
+                        </div>
+                    </article>
+
+                    <article class="activity-card">
+                        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=85"
+                             alt="Volunteers participating in a community programme">
+                        <div class="activity-content">
+                            <span class="activity-tag">VOLUNTEERING</span>
+                            <h3>Community Clean-Up</h3>
+                            <p>Encouraging residents to remove stagnant water and maintain cleaner surroundings.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="cta-section">
+            <div class="container cta-content">
+                <div>
+                    <span class="section-label">BE PART OF THE CHANGE</span>
+                    <h2>A Healthier Community Starts With You.</h2>
+                    <p>Spread awareness, practise prevention and encourage others to stay safe.</p>
+                </div>
+                <a href="#contact" class="btn btn-white">Join Our Campaign <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section faq-section" id="faq">
+            <div class="container faq-container">
+
+                <div class="section-heading">
+                    <span class="section-label">GOT QUESTIONS?</span>
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Find answers to common questions about malaria.</p>
+                </div>
+
+                <div class="faq-list">
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            What causes malaria?
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Malaria is caused by Plasmodium parasites, which are mainly transmitted through bites from infected female Anopheles mosquitoes.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            What are the common symptoms?
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Common symptoms include fever, headache, chills and weakness. A health professional can arrange a test to confirm malaria.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Can malaria be prevented?
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. Prevention includes sleeping under insecticide-treated nets, using appropriate repellents, protecting windows and doors, and reducing mosquito breeding sites.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Is malaria contagious from person to person?
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Malaria does not normally spread through touching, hugging or sharing food. It is mainly transmitted through infected mosquitoes, although certain blood-related transmission routes exist.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            What should I do if I suspect malaria?
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Visit a qualified healthcare provider for testing and appropriate treatment. Do not rely on symptoms alone or take antimalarial medicines without appropriate medical guidance.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Who is most vulnerable to severe malaria?
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Children under five, pregnant women and other vulnerable groups are at higher risk of severe malaria and should receive appropriate preventive care.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">GET IN TOUCH</span>
+                    <h2>Contact & Support</h2>
+                    <p>Have a question or want to support our awareness campaign? Reach out to us.</p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-info">
+                        <h3>Let's Build a Healthier Community</h3>
+                        <p>We welcome questions, suggestions, volunteers and community partnerships.</p>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>info@malariacare.org</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+                            <div>
+                                <h4>Our Community</h4>
+                                <p>Port Harcourt, Rivers State, Nigeria</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                            <div>
+                                <h4>Support Hours</h4>
+                                <p>Monday – Friday, 9:00 AM – 5:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send Us a Message</h3>
+
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="What is your message about?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+
+                        <p class="form-notice" id="formNotice" aria-live="polite"></p>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo footer-logo">
+                    <span class="logo-icon"><i class="fas fa-heartbeat"></i></span>
+                    <span>Malaria<span class="logo-green">Care</span></span>
+                </a>
+                <p>
+                    Educating communities, promoting prevention and supporting
+                    healthier lives. Together, we can make a difference.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#about">About Us</a>
+                <a href="#information">Health Information</a>
+                <a href="#prevention">Prevention Tips</a>
+                <a href="#activities">Activities</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Resources</h3>
+                <a href="#myths">Myth vs Fact</a>
+                <a href="#faq">FAQs</a>
+                <a href="#contact">Contact Us</a>
+                <a href="https://www.who.int/news-room/fact-sheets/detail/malaria" target="_blank" rel="noopener noreferrer">WHO Malaria Guide</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Health Reminder</h3>
+                <p>Prevent mosquito bites. Get tested early. Follow professional medical advice.</p>
+                <a href="https://www.nmep.gov.ng/" target="_blank" rel="noopener noreferrer">Nigeria NMEP Website</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> MalariaCare. All Rights Reserved.</p>
+            <p>Designed for Community Health Awareness.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
